@@ -18,9 +18,11 @@ ___
 - At The Bottom Of The Page Click *Commit New File* 
 - Go To Your Wordpress Site Admin
 - Go To The Page You Want To Add It To
-- In The Site Editor, Click *Widgets*
-- Choose *html*
-- Enter Or Copy And Paste The Code Below:
+- In The Site Editor, Click *Page Builder*
+- Click *Add Widgets*
+- Choose *Custom html*
+- Click *Edit* When Mousing Over The Widget
+- In The Content Box, Enter Or Copy And Paste The Code Below:
 
       <iframe src="https://richienb.github.io/Spectre-Mattcre-Web-Embed-Pages/SiteName" width="420" height="315" frameborder="0" allowfullscreen="allowfullscreen 
       <iframe>
