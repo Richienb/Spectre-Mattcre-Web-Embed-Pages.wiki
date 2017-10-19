@@ -12,6 +12,7 @@ ___
 *Spectre-Mattcre-Web-Embed-Pages / my_project*
 - Press The **/** Key On Your Keyboard. It Should Now Look Like: \
 *Spectre-Mattcre-Web-Embed-Pages / my_project / Name Your File*
+- In The New Box, Type *index.html*
 - Paste In The Code That You Copied To Your Clipboard Earlier
 - Replace *// Insert Your JavaScript Code Here* With Your JavaScript Code* With Your JavaScript Code
 - At The Bottom Of The Page Click *Commit New File* 
